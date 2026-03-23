@@ -1,0 +1,9 @@
+{
+  "author": "Your Name",
+  "hours_back": 24,
+  "format": "plain",
+  "repos": [
+    "~/projects/my-app",
+    "~/projects/another-repo"
+  ]
+}
